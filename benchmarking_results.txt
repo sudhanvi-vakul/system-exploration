@@ -1,0 +1,2 @@
+ReLU  -> Exec Time: 0.3102 ms | CPU Time: 0.0019 s | Mem: 8.6133 MiB
+Swish -> Exec Time: 0.5198 ms | CPU Time: 0.0027 s | Mem: 8.8359 MiB
